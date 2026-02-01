@@ -1,0 +1,1908 @@
+/* --------------------------------- Global ----------------------- */
+:root {
+  --main-color: #cbfe1c;
+}
+
+::selection {
+  background-color: #cbfe1c;
+  color: black;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Chakra Petch", sans-serif !important;
+  background-color: #0b0e13 !important;
+  color: white !important;
+  padding-top: 70px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Days One", sans-serif;
+}
+
+/* --------------------------------- Header ------------------------ */
+
+.navbar {
+  background-color: #0b0e13;
+  --bs-navbar-color: #f1f1f1 !important;
+  --bs-navbar-active-color: var(--main-color) !important;
+  --bs-navbar-hover-color: var(--main-color) !important;
+  border-bottom: 1px solid #1e2939;
+}
+
+.navbar-brand {
+  --bs-navbar-brand-color: var(--main-color);
+  font-size: 17.5px !important;
+}
+
+.navbar-brand:hover {
+  color: var(--main-color) !important;
+}
+
+.navbar-toggler {
+  --bs-border-width: 0;
+  --bs-navbar-toggler-focus-width: 0;
+}
+
+.navbar-toggler i {
+  transition: 0.2s;
+}
+
+.navbar-toggler i:hover {
+  color: var(--main-color) !important;
+}
+
+.navbar-nav li a {
+  font-size: 14px !important;
+  line-height: 21px !important;
+}
+
+.nav-item .active {
+  border-top: 1px solid #1e2939;
+  padding-top: 18px !important;
+}
+
+.min-nav {
+  border-top: 1px solid #1e2939;
+}
+
+.min-nav button {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.btn {
+  --bs-btn-border-width: 0 !important;
+}
+
+.min-nav .btn1:hover {
+  color: var(--main-color) !important;
+}
+
+.btn1:hover i {
+  color: var(--main-color) !important;
+}
+
+.min-nav .btn3 {
+  background-color: var(--main-color);
+  color: black;
+  padding: 10.5px 21px !important;
+  transition: 0.5s;
+}
+
+.min-nav .btn3:hover,
+.max-nav .btn3:hover {
+  background-color: #a4ce1a;
+  color: black;
+}
+
+.max-nav .btn3 {
+  background-color: var(--main-color);
+  color: black;
+  padding: 8px 24px;
+  transition: 0.5s;
+}
+
+/* --------------------------------- Main ------------------------ */
+/* --------------------------------- Hero Section ------------------------ */
+#hero {
+  padding: 120px 0 145px 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
+    url("./Images/hero-bg.jpg");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#hero .content {
+  margin-bottom: 50px;
+}
+
+#hero h1 {
+  margin-bottom: 14px;
+  font-size: 31.5px;
+  line-height: 39.375px;
+}
+
+#hero h1 span {
+  color: var(--main-color);
+}
+
+#hero .content p {
+  color: #d1d5dc;
+  margin-bottom: 21px;
+  font-size: 12.25px;
+  line-height: 19.9062px;
+}
+
+#hero .content .btn {
+  border: 1.6px solid var(--main-color);
+  padding: 10.5px 0;
+  font-size: 12.25px;
+  line-height: 17.5px;
+}
+
+#hero .content .btn1 {
+  background-color: var(--main-color);
+  transition: 0.5s;
+}
+
+#hero .content .btn2 {
+  color: var(--main-color);
+}
+
+#hero .content .btn1:hover,
+#hero .content .btn2:hover {
+  background-color: #a4ce1a;
+  color: black;
+}
+
+#hero .image {
+  height: 224px;
+  background-image: linear-gradient(90deg, #cbfe1d 0%, #07df72 100%);
+  border-radius: 10.5px;
+  padding: 3.5px;
+}
+
+#hero .image img {
+  border-radius: 10.5px;
+}
+
+#hero .hero-image {
+  position: relative;
+}
+
+#hero .hero-image span {
+  background-color: #0b0e13;
+  border: 0.8px solid #364153;
+  padding: 14px;
+  position: absolute;
+  left: -14px;
+  bottom: -14px;
+}
+
+#hero .hero-image span .para {
+  margin-left: 10px;
+}
+
+#hero .hero-image span .text {
+  font-size: 10.5px;
+  line-height: 14px;
+  color: #99a1af;
+  margin: 0;
+}
+
+#hero .hero-image span .num {
+  font-size: 15.75px;
+  line-height: 24.5px;
+  margin: 0;
+}
+
+/* --------------------------------- Section Title ------------------------ */
+.section-title {
+  margin-bottom: 42px;
+}
+
+.section-title h2 {
+  font-size: 26.25px;
+  line-height: 31.5px;
+}
+
+.section-title .effect {
+  margin-bottom: 14px;
+  color: var(--main-color);
+  font-size: 12.25px;
+  line-height: 17.5px;
+  letter-spacing: 3px;
+  position: relative;
+}
+
+.section-title .effect::before {
+  content: "";
+  background-image: linear-gradient(-90deg, var(--main-color) 50%, #0b0e13);
+  width: 5%;
+  height: 2.5px;
+  position: absolute;
+  left: 35%;
+  top: 8px;
+}
+
+.section-title .effect::after {
+  content: "";
+  background-image: linear-gradient(90deg, var(--main-color) 50%, #0b0e13);
+  width: 5%;
+  height: 2.5px;
+  position: absolute;
+  right: 35%;
+  top: 8px;
+}
+
+/* --------------------------------- Latest Games Section ------------------------ */
+#latest-games {
+  padding: 56px 0;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 45px !important;
+  height: 45px !important;
+  border-radius: 50%;
+  border: 1.6px solid #707781 !important;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  border-color: var(--main-color) !important;
+}
+
+.carousel-control-prev:hover i,
+.carousel-control-next:hover i {
+  color: var(--main-color) !important;
+}
+
+.carousel-item .row .image {
+  position: relative;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.carousel-item .row .image:hover {
+  border: 1.6px solid var(--main-color);
+}
+
+.carousel-item .row img {
+  aspect-ratio: 3.3/2.5;
+  object-fit: cover;
+  transition: 0.3s;
+  border-radius: inherit;
+  background: transparent;
+}
+
+.carousel-item .row .image:hover img {
+  transform: scale(1.07);
+}
+
+.carousel-item .row .image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+    0deg,
+    var(--main-color) 1%,
+    transparent 50%
+  );
+  opacity: 0;
+  transition: 0.3s;
+  border-radius: inherit;
+}
+
+.carousel-item .row .image:hover::after {
+  opacity: 1;
+}
+
+.carousel-item .row .image .spans {
+  position: absolute;
+  top: -32px;
+  left: 16px;
+  transition: 0.3s;
+}
+
+.carousel-item .row .image:hover .spans {
+  top: 20px;
+}
+
+.carousel-item .row .image .spans span {
+  padding: 3.5px 10.5px;
+  margin-right: 7px;
+  border-radius: 50px;
+  background-color: rgba(24, 39, 40, 0.8);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 14px;
+}
+
+.carousel-item .row .image .para {
+  position: absolute;
+  left: 0;
+  bottom: -70;
+  right: 0;
+  transition: 0.3s;
+}
+
+.carousel-item .row .image:hover .para {
+  bottom: 0;
+  z-index: 2;
+}
+
+.carousel-item .row .image .para p {
+  color: black;
+  font-size: 16.875px;
+  font-weight: 700;
+  line-height: 26.25px;
+}
+
+.buttons .btn {
+  border: 1.6px solid var(--main-color) !important;
+  color: var(--main-color) !important;
+  padding: 10.5px 21px !important;
+  font-size: 12.25px !important;
+  line-height: 17.5px !important;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.buttons .btn:hover {
+  background-color: var(--main-color);
+  color: black !important;
+}
+
+/* --------------------------------- What We Do Section ------------------------ */
+#what-we-do {
+  padding: 56px 0 42px 0;
+}
+
+#what-we-do .section-title h2 {
+  margin-bottom: 7px !important;
+  font-size: 21px;
+  line-height: 28px;
+}
+
+#what-we-do .section-title .effect::before {
+  width: 5%;
+  left: 34%;
+}
+
+#what-we-do .section-title .effect::after {
+  width: 5%;
+  right: 34%;
+}
+
+#what-we-do .section-title .text {
+  font-size: 21px;
+  line-height: 28px;
+}
+
+#what-we-do .section-title .text span {
+  color: var(--main-color);
+}
+
+#what-we-do .card {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 14px;
+  border: 0.8px solid #364153;
+  aspect-ratio: 3/3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+#what-we-do .card .icon {
+  width: 42px;
+  height: 42px;
+  background-color: #1e2939;
+  margin: 0 auto 10.5px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+#what-we-do .card h3 {
+  font-size: 15.75px;
+  line-height: 19.6875px;
+}
+
+#what-we-do .card .icon i {
+  color: #cbfe1c;
+  transition: 0.3s;
+}
+
+#what-we-do .card:hover {
+  border: 0.8px solid var(--main-color);
+}
+
+#what-we-do .card:hover .icon {
+  background-color: var(--main-color);
+}
+
+#what-we-do .card:hover .icon i {
+  color: black;
+}
+
+#what-we-do .card .triangle-top {
+  border-top: 12px solid var(--main-color);
+  border-left: 12px solid var(--main-color);
+  border-bottom: 12px solid transparent;
+  border-right: 12px solid transparent;
+  position: absolute;
+  top: -24px;
+  left: -24px;
+  transition: 0.3s;
+}
+
+#what-we-do .card .triangle-bottom {
+  border-bottom: 12px solid var(--main-color);
+  border-right: 12px solid var(--main-color);
+  border-top: 12px solid transparent;
+  border-left: 12px solid transparent;
+  position: absolute;
+  bottom: -24px;
+  right: -24px;
+  transition: 0.3s;
+}
+
+#what-we-do .card:hover .triangle-top {
+  top: 18px;
+  left: 18px;
+}
+
+#what-we-do .card:hover .triangle-bottom {
+  bottom: 18px;
+  right: 18px;
+}
+
+#what-we-do .container-xxl::after {
+  content: "";
+  width: 80%;
+  max-width: 600px;
+  height: 3px;
+  background-image: linear-gradient(
+    90deg,
+    transparent,
+    var(--main-color) 50%,
+    transparent
+  );
+  box-shadow: 0 0 10px var(--main-color), 0 0 20px #cbfe1c4d;
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+/* --------------------------------- Sponsors Section ------------------------ */
+#sponsors {
+  padding: 75px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.marquee {
+  height: 90px;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+#sponsors .marquee .image {
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+}
+
+.marquee .inner-marquee {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+}
+
+.marquee.marquee-reverse .inner-marquee {
+  animation: marquee-reverse 40s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.shadow {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100px;
+  z-index: 2;
+}
+.shadow-first {
+  left: 0;
+  background: linear-gradient(to right, #0b0e13 0%, transparent 100%);
+}
+
+.shadow-last {
+  right: 0;
+  background: linear-gradient(to left, #0b0e13 0%, transparent 100%);
+}
+
+#sponsors .back-shadow {
+  background-image: radial-gradient(var(--main-color) 0%, #0b0e13 80%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 170%;
+  transform: translate(-50%, -50%);
+}
+
+/* --------------------------------- Team Members Section ------------------------ */
+#team-members {
+  padding: 84px 0;
+}
+
+#team-members .section-title {
+  margin-bottom: 56px;
+}
+
+#team-members .section-title .effect {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+#team-members .section-title .effect::before {
+  width: 9%;
+  height: 1.5px;
+  left: 30%;
+}
+
+#team-members .section-title .effect::after {
+  width: 9%;
+  height: 1.5px;
+  right: 30%;
+}
+
+#team-members .section-title h2 {
+  font-size: 42px;
+  line-height: 42px;
+}
+
+#team-members .section-title .text {
+  color: #99a1af;
+  margin-top: 21px !important;
+  font-size: 17.5px;
+  line-height: 24.5px;
+  font-weight: 400 !important;
+}
+
+#team-members .row .content {
+  padding: 21px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+#team-members .row .content::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: grayscale(100%);
+  transition: bottom 0.5s;
+  z-index: 0;
+}
+
+#team-members .row .rounded-4:hover .content::before {
+  bottom: 100%;
+}
+
+#team-members .row .content h3 {
+  margin-bottom: 3.5px;
+  font-size: 17.5px;
+  line-height: 24.5px;
+  color: white;
+}
+
+#team-members .row .content .text {
+  font-size: 12.25px;
+  line-height: 17.5px;
+  color: var(--main-color);
+}
+
+#team-members .row .content .date {
+  font-size: 10.5px;
+  line-height: 14px;
+  color: #99a1af;
+}
+
+#team-members .row .content .name {
+  color: var(--main-color);
+  font-size: 15.75px;
+  line-height: 24.5px;
+  writing-mode: vertical-rl;
+}
+
+/* --------------------------------- Contact Section ------------------------ */
+#contact {
+  padding: 84px 0;
+  background-color: #0e141f;
+}
+
+#contact .section-title {
+  margin-bottom: 56px;
+}
+
+#contact .section-title .effect {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+#contact .section-title .effect::before {
+  width: 9%;
+  height: 1.5px;
+  left: 28%;
+}
+
+#contact .section-title .effect::after {
+  width: 9%;
+  height: 1.5px;
+  right: 28%;
+}
+
+#contact .section-title h2 {
+  font-size: 42px;
+  line-height: 42px;
+}
+
+#contact .section-title .text {
+  color: #99a1af;
+  margin-top: 21px !important;
+  font-size: 17.5px;
+  line-height: 24.5px;
+  font-weight: 400 !important;
+}
+
+#contact .card {
+  padding: 30px;
+  background-color: #1e2939;
+  color: white;
+}
+
+#contact .card .inner-card {
+  margin-bottom: 22.5px;
+}
+
+#contact .card .inner-card .icon {
+  background-color: var(--main-color);
+  width: 60px;
+  height: 60px;
+  text-align: center;
+}
+
+#contact .card .inner-card h3 {
+  font-size: 18.75px;
+  line-height: 26.25px;
+}
+
+#contact .card .inner-card p {
+  color: #99a1af;
+  font-size: 15px;
+  line-height: 22.5px;
+}
+
+#contact .end-card {
+  background-image: linear-gradient(90deg, var(--main-color) 0%, #22e071 100%);
+}
+
+#contact .end-card h3 {
+  color: black;
+  margin-bottom: 15px;
+  font-size: 22.5px;
+  line-height: 30px;
+}
+
+#contact .end-card p {
+  color: black;
+  margin-bottom: 22.5px;
+  font-size: 15px;
+  line-height: 22.5px;
+}
+
+#contact .end-card .icon {
+  background-color: black;
+  width: 45px;
+  height: 45px;
+  text-align: center;
+}
+
+#contact .message .card {
+  padding: 28px;
+}
+
+#contact .message .card h3 {
+  margin-bottom: 21px;
+  font-size: 21px;
+  line-height: 28px;
+}
+
+#contact .message .card form .form-control:focus,
+#contact .message .card form .form-select:focus {
+  box-shadow: 0 0 0 2px var(--main-color) !important;
+}
+
+#contact .message .card form label {
+  color: #d1d5dc;
+  margin-bottom: 7px;
+  font-weight: 700;
+  font-size: 12.25px;
+  line-height: 17.5px;
+}
+
+#contact .message .card form input,
+#contact .message .card form select,
+#contact .message .card form textarea {
+  padding: 10.5px 14px;
+  border: 0.8px solid #4a5565;
+  background-color: #364153;
+  color: white;
+  border-radius: 7px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  resize: none;
+}
+
+#contact .message .card form .form-check {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+}
+
+#contact .message .card form .form-check-label {
+  color: #99a1af;
+  font-weight: 400;
+  margin: 0;
+}
+
+#contact .message .card form .form-check-input {
+  width: 17.5px;
+  height: 17.5px;
+  padding: 0;
+  margin: 0;
+  border-radius: 1px;
+  background-color: white;
+}
+
+#contact .message .card form .form-check-input:checked {
+  background-color: #7f65d0;
+}
+
+#contact .message .card form .form-check-input:focus {
+  box-shadow: 0 0 0 2px var(--main-color) !important;
+}
+
+#contact .message .card form button {
+  background-color: var(--main-color);
+  color: black;
+  margin-top: 21px;
+  padding: 14px 21px;
+  border-radius: 7px;
+  font-size: 15.75px;
+  font-weight: 700;
+  line-height: 24.5px;
+}
+
+#contact .message .card form button:hover {
+  background-color: #a8d321;
+}
+
+#contact .message .card .avalabile {
+  padding-top: 28px;
+  margin-top: 28px;
+  border-top: 0.8px solid #364153;
+}
+
+#contact .message .card .avalabile span {
+  color: var(--main-color);
+  display: block;
+  margin-bottom: 3.5px;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+#contact .message .card .avalabile p {
+  color: #7e8695;
+  font-weight: 500;
+  font-size: 12.25px;
+  line-height: 17.5px;
+}
+
+/* --------------------------------- Footer Section ------------------------ */
+#footer {
+  background-color: #000000;
+  padding: 42px 0;
+}
+
+#footer .row span {
+  margin-bottom: 21px;
+}
+
+#footer .row p {
+  color: #99a1af;
+  margin-bottom: 21px;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+#footer .row .links a {
+  margin-right: 30px;
+  text-decoration: none;
+}
+
+#footer .row .links a:hover i {
+  color: var(--main-color) !important;
+}
+
+#footer .row h4 {
+  margin-bottom: 21px;
+  font-size: 17.5px;
+  line-height: 24.5px;
+}
+
+#footer .row ul li {
+  margin-bottom: 10.5px;
+}
+
+#footer .row ul li a {
+  text-decoration: none;
+  color: #99a1af;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+#footer .row ul li a:hover {
+  color: var(--main-color);
+}
+
+#footer .text-center {
+  padding-top: 28px;
+  margin-top: 15px;
+  border-top: 0.8px solid #1e2939;
+}
+
+#footer .text-center p {
+  color: #99a1af;
+  margin-bottom: 14px;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+#footer .text-center a {
+  text-decoration: none;
+  color: #99a1af;
+  margin-right: 21px;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+#footer .text-center a:hover {
+  color: var(--main-color);
+}
+
+@media screen and (min-width: 642px) {
+  /* --------------------------------- Header ------------------------ */
+  .navbar-brand {
+    font-size: 18.75px !important;
+    padding: 0 !important;
+  }
+
+  .navbar-nav li a {
+    font-size: 15px !important;
+    line-height: 22.5px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .min-nav button {
+    font-size: 15px;
+    line-height: 22.5px;
+    padding-bottom: 11px !important;
+  }
+
+  .min-nav .btn3 {
+    padding: 11.25px 22.5px !important;
+  }
+
+  /* --------------------------------- Main ------------------------ */
+  /* --------------------------------- Hero Section ------------------------ */
+  #hero .content .btn {
+    display: inline-block !important;
+    width: 200px !important;
+    padding: 15px 0;
+    font-size: 15px;
+    line-height: 22.5px;
+  }
+
+  #hero .content .btn1 {
+    margin: 0 5px 0 0 !important;
+  }
+
+  #hero h1 {
+    margin-bottom: 15px;
+    font-size: 45px;
+    line-height: 56.25px;
+  }
+
+  #hero .content p {
+    margin-bottom: 22.5px;
+    font-size: 15px;
+    line-height: 24.375px;
+  }
+
+  #hero .image {
+    height: 300px;
+  }
+
+  #hero .hero-image span {
+    padding: 22.5px;
+  }
+
+  #hero .hero-image span .para {
+    margin-left: 15px;
+  }
+
+  #hero .hero-image span .text {
+    font-size: 11.25px;
+    line-height: 15px;
+  }
+
+  #hero .hero-image span .num {
+    font-size: 18.75px;
+    line-height: 26.25px;
+  }
+
+  /* --------------------------------- Section Title ------------------------ */
+  .section-title {
+    margin-bottom: 45px;
+  }
+
+  .section-title h2 {
+    font-size: 33.75px;
+    line-height: 37.5px;
+  }
+
+  .section-title .effect {
+    margin-bottom: 15px;
+    font-size: 13.125px;
+    line-height: 18.75px;
+  }
+
+  .section-title .effect::before {
+    width: 10%;
+    height: 2.5px;
+    left: 30%;
+  }
+
+  .section-title .effect::after {
+    width: 10%;
+    height: 2.5px;
+    right: 30%;
+  }
+
+  /* --------------------------------- Latest Games Section ------------------------ */
+  #latest-games {
+    padding: 60px 0;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 52px !important;
+    height: 52px !important;
+  }
+
+  #latest-games .carousel .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 30px;
+    margin-top: 20px;
+  }
+
+  .buttons .btn {
+    padding: 15px 0 !important;
+    font-size: 15px !important;
+    line-height: 22.5px !important;
+    width: 35%;
+  }
+
+  /* --------------------------------- What We Do Section ------------------------ */
+  #what-we-do {
+    padding: 60px 0 45px 0;
+  }
+
+  #what-we-do .section-title h2 {
+    margin-bottom: 7.5px !important;
+    font-size: 28.125px;
+    line-height: 33.75px;
+  }
+
+  #what-we-do .section-title .effect::before {
+    width: 10%;
+    height: 2px;
+    left: 29%;
+  }
+
+  #what-we-do .section-title .effect::after {
+    width: 10%;
+    height: 2px;
+    right: 29%;
+  }
+
+  #what-we-do .section-title .text {
+    font-size: 28.125px;
+    line-height: 33.75px;
+  }
+
+  #what-we-do .card {
+    padding: 15px;
+  }
+
+  #what-we-do .card .icon {
+    width: 45px;
+    height: 45px;
+    margin: 0 auto 11.25px auto;
+  }
+
+  #what-we-do .card h3 {
+    font-size: 16.875px;
+    line-height: 21.0938px;
+  }
+
+  #what-we-do .card .icon i {
+    font-size: 18px;
+  }
+
+  /* --------------------------------- Team Members Section ------------------------ */
+  #team-members {
+    padding: 90px 0;
+  }
+
+  #team-members .section-title {
+    margin-bottom: 60px;
+  }
+
+  #team-members .section-title .effect {
+    font-size: 15px;
+    line-height: 22.5px;
+  }
+
+  #team-members .section-title .effect::before {
+    width: 9%;
+    height: 2px;
+    left: 30%;
+  }
+
+  #team-members .section-title .effect::after {
+    width: 9%;
+    height: 2px;
+    right: 30%;
+  }
+
+  #team-members .section-title h2 {
+    font-size: 45px;
+    line-height: 45px;
+  }
+
+  #team-members .section-title .text {
+    margin-top: 22.5px !important;
+    font-size: 18.75px;
+    line-height: 26.25px;
+  }
+
+  #team-members .row .content {
+    padding: 22.5px;
+  }
+
+  #team-members .row .content h3 {
+    margin-bottom: 3.75px;
+    font-size: 18.75px;
+    line-height: 26.25px;
+  }
+
+  #team-members .row .content .text {
+    font-size: 13.125px;
+    line-height: 18.75px;
+  }
+
+  #team-members .row .content .date {
+    font-size: 11.25px;
+    line-height: 15px;
+  }
+
+  #team-members .row .content .name {
+    font-size: 16.875px;
+    line-height: 26.25px;
+  }
+
+  /* --------------------------------- Contact Section ------------------------ */
+  #contact {
+    padding: 90px 0;
+  }
+
+  #contact .section-title {
+    margin-bottom: 60px;
+  }
+
+  #contact .section-title .effect {
+    font-size: 15px;
+    line-height: 22.5px;
+  }
+
+  #contact .section-title .effect::before {
+    width: 9%;
+    height: 2.5px;
+    left: 29%;
+  }
+
+  #contact .section-title .effect::after {
+    width: 9%;
+    height: 2.5px;
+    right: 29%;
+  }
+
+  #contact .section-title h2 {
+    font-size: 45px;
+    line-height: 45px;
+  }
+
+  #contact .section-title .text {
+    margin-top: 22.5px !important;
+    font-size: 18.75px;
+    line-height: 26.25px;
+  }
+
+  #contact .message .card {
+    padding: 30px;
+  }
+
+  #contact .message .card h3 {
+    margin-bottom: 22.5px;
+    font-size: 22.5px;
+    line-height: 30px;
+  }
+
+  #contact .message .card form label {
+    margin-bottom: 7.5px;
+    font-size: 13.125px;
+    line-height: 18.75px;
+  }
+
+  #contact .message .card form input,
+  #contact .message .card form select,
+  #contact .message .card form textarea {
+    padding: 11.25px 15px;
+    border-radius: 7.5px;
+    font-size: 15px;
+    line-height: 22.5px;
+  }
+
+  #contact .message .card form .form-check-input {
+    width: 18.75px;
+    height: 18.75px;
+  }
+
+  #contact .message .card form button {
+    margin-top: 22.5px;
+    padding: 15px 22.5px;
+    border-radius: 7.5px;
+    font-size: 16.875px;
+    line-height: 26.25px;
+  }
+
+  #contact .message .card .avalabile {
+    padding-top: 30px;
+    margin-top: 30px;
+  }
+
+  #contact .message .card .avalabile span {
+    margin-bottom: 3.75px;
+    font-size: 22.5px;
+    line-height: 30px;
+  }
+
+  #contact .message .card .avalabile p {
+    font-size: 13.125px;
+    line-height: 18.75px;
+  }
+
+  /* --------------------------------- Footer Section ------------------------ */
+  #footer {
+    padding: 45px 0;
+  }
+
+  #footer .row span {
+    margin-bottom: 22.5px;
+  }
+
+  #footer .row p {
+    margin-bottom: 22.5px;
+    font-size: 15px;
+    line-height: 22.5px;
+  }
+
+  #footer .row .links a {
+    margin-right: 10px;
+  }
+
+  #footer .row h4 {
+    margin-bottom: 22.5px;
+    font-size: 18.75px;
+    line-height: 26.25px;
+  }
+
+  #footer .row ul li {
+    margin-bottom: 11.25px;
+  }
+
+  #footer .row ul li a {
+    font-size: 15px;
+    line-height: 22.5px;
+  }
+
+  #footer .text-center {
+    padding-top: 30px;
+    margin-top: 15px;
+  }
+
+  #footer .text-center p {
+    margin-bottom: 15px;
+    font-size: 15px;
+    line-height: 22.5px;
+  }
+
+  #footer .text-center a {
+    margin-right: 22.5px;
+    font-size: 15px;
+    line-height: 22.5px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  /* --------------------------------- Header ------------------------ */
+  .navbar-brand {
+    font-size: 20px !important;
+  }
+
+  .navbar-nav li a {
+    font-size: 16px !important;
+    line-height: 24px !important;
+  }
+
+  .min-nav button {
+    font-size: 16px;
+    line-height: 24px;
+    padding-bottom: 12px !important;
+  }
+
+  .min-nav .btn3 {
+    padding: 12px 24px !important;
+  }
+
+  /* --------------------------------- Main ------------------------ */
+  /* --------------------------------- Hero Section ------------------------ */
+  #hero .content {
+    margin-bottom: 70px;
+  }
+
+  #hero .content .btn {
+    padding: 16px 0;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #hero .content .btn1 {
+    margin: 0 10px 0 0 !important;
+  }
+
+  #hero h1 {
+    margin-bottom: 24px;
+    font-size: 48px;
+    line-height: 60px;
+  }
+
+  #hero .content p {
+    margin-bottom: 32px;
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  #hero .image {
+    height: 384px;
+  }
+
+  #hero .hero-image span {
+    padding: 24px;
+  }
+
+  #hero .hero-image span .text {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  #hero .hero-image span .num {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  /* --------------------------------- Section Title ------------------------ */
+  .section-title {
+    margin-bottom: 64px;
+  }
+
+  .section-title h2 {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  .section-title .effect {
+    margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .section-title .effect::before {
+    width: 9%;
+    height: 1.5px;
+    left: 30%;
+    top: 12px;
+  }
+
+  .section-title .effect::after {
+    width: 9%;
+    height: 1.5px;
+    right: 30%;
+    top: 12px;
+  }
+
+  /* --------------------------------- Latest Games Section ------------------------ */
+  #latest-games {
+    padding: 96px 0;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 55px !important;
+    height: 55px !important;
+  }
+
+  .buttons .btn {
+    padding: 16px 0 !important;
+    font-size: 18px !important;
+    line-height: 28px !important;
+    width: 30%;
+  }
+
+  /* --------------------------------- What We Do Section ------------------------ */
+  #what-we-do {
+    padding: 96px 0 48px 0;
+  }
+
+  #what-we-do .section-title h2 {
+    margin-bottom: 8px !important;
+    font-size: 36px;
+    line-height: 40px;
+  }
+
+  #what-we-do .section-title .effect::before {
+    width: 9%;
+    height: 1.5px;
+    left: 30%;
+    top: 12px;
+  }
+
+  #what-we-do .section-title .effect::after {
+    width: 9%;
+    height: 1.5px;
+    right: 30%;
+    top: 12px;
+  }
+
+  #what-we-do .section-title .text {
+    font-size: 36px;
+    line-height: 40px;
+  }
+
+  #what-we-do .card {
+    padding: 24px;
+  }
+
+  #what-we-do .card .icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px auto;
+  }
+
+  #what-we-do .card h3 {
+    font-size: 20px;
+    line-height: 25px;
+  }
+
+  #what-we-do .card .icon i {
+    font-size: 24px;
+  }
+
+  /* --------------------------------- Team Members Section ------------------------ */
+  #team-members {
+    padding: 96px 0;
+  }
+
+  #team-members .section-title {
+    margin-bottom: 64px;
+  }
+
+  #team-members .section-title .effect {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #team-members .section-title .effect::before {
+    width: 9%;
+    height: 2px;
+    left: 32%;
+  }
+
+  #team-members .section-title .effect::after {
+    width: 9%;
+    height: 2px;
+    right: 32%;
+  }
+
+  #team-members .row .content {
+    padding: 24px;
+  }
+
+  #team-members .row .content h3 {
+    margin-bottom: 4px;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  #team-members .row .content .text {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  #team-members .row .content .date {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  #team-members .row .content .name {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  /* --------------------------------- Contact Section ------------------------ */
+  #contact {
+    padding: 96px 0;
+  }
+
+  #contact .section-title {
+    margin-bottom: 64px;
+  }
+
+  #contact .section-title .effect {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #contact .section-title .effect::before {
+    width: 9%;
+    height: 1.5px;
+    left: 30%;
+  }
+
+  #contact .section-title .effect::after {
+    width: 9%;
+    height: 1.5px;
+    right: 30%;
+  }
+
+  #contact .card {
+    padding: 32px;
+  }
+
+  #contact .card .inner-card {
+    margin-bottom: 24px;
+  }
+
+  #contact .card .inner-card .icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  #contact .card .inner-card h3 {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  #contact .card .inner-card p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #contact .end-card h3 {
+    margin-bottom: 16px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  #contact .end-card p {
+    margin-bottom: 24px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #contact .end-card .icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  #contact .message .card {
+    padding: 32px;
+  }
+
+  #contact .message .card h3 {
+    margin-bottom: 24px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  #contact .message .card form label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  #contact .message .card form input,
+  #contact .message .card form select,
+  #contact .message .card form textarea {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #contact .message .card form .form-check-input {
+    width: 20px;
+    height: 20px;
+  }
+
+  #contact .message .card form button {
+    margin-top: 24px;
+    padding: 16px 24px;
+    border-radius: 8px;
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  #contact .message .card .avalabile {
+    padding-top: 32px;
+    margin-top: 32px;
+  }
+
+  #contact .message .card .avalabile span {
+    margin-bottom: 4px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  #contact .message .card .avalabile p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  /* --------------------------------- Footer Section ------------------------ */
+  #footer {
+    padding: 64px 0;
+  }
+
+  #footer .row span {
+    margin-bottom: 24px;
+  }
+
+  #footer .row p {
+    margin-bottom: 24px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #footer .row h4 {
+    margin-bottom: 24px;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  #footer .row ul li {
+    margin-bottom: 12px;
+  }
+
+  #footer .row ul li a {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #footer .text-center {
+    padding-top: 32px;
+    margin-top: 25px;
+  }
+
+  #footer .text-center p {
+    margin-bottom: 0;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #footer .text-center a {
+    margin-right: 24px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  /* --------------------------------- Header ------------------------ */
+  .navbar {
+    --bs-navbar-color: white !important;
+  }
+
+  .nav-item .active {
+    border-top: none;
+    padding-top: 8px !important;
+  }
+
+  .navbar-nav li a {
+    margin-bottom: 0px !important;
+  }
+
+  /* --------------------------------- Main ------------------------ */
+  /* --------------------------------- Hero Section ------------------------ */
+  #hero .content {
+    margin-bottom: 0;
+  }
+
+  #hero h1 {
+    font-size: 60px;
+    line-height: 75px;
+  }
+
+  /* --------------------------------- Section Title ------------------------ */
+  .section-title .effect::before {
+    width: 7%;
+    left: 35%;
+  }
+
+  .section-title .effect::after {
+    width: 7%;
+    right: 35%;
+  }
+
+  /* --------------------------------- Latest Games Section ------------------------ */
+  .buttons .btn {
+    width: 22%;
+  }
+
+  /* --------------------------------- What We Do Section ------------------------ */
+  #what-we-do .section-title h2 {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  #what-we-do .section-title .effect::before {
+    width: 6%;
+    height: 2px;
+    left: 36%;
+  }
+
+  #what-we-do .section-title .effect::after {
+    width: 6%;
+    height: 2px;
+    right: 36%;
+  }
+
+  #what-we-do .section-title .text {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  /* --------------------------------- Team Members Section ------------------------ */
+  #team-members .section-title .effect::before {
+    width: 6%;
+    height: 1.5px;
+    left: 37%;
+  }
+
+  #team-members .section-title .effect::after {
+    width: 6%;
+    height: 1.5px;
+    right: 37%;
+  }
+
+  #team-members .section-title h2 {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  #team-members .section-title .text {
+    margin-top: 24px !important;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  /* --------------------------------- Contact Section ------------------------ */
+  #contact .section-title .effect::before {
+    width: 6%;
+    height: 1.5px;
+    left: 36%;
+  }
+
+  #contact .section-title .effect::after {
+    width: 6%;
+    height: 1.5px;
+    right: 36%;
+  }
+
+  #contact .section-title h2 {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  #contact .section-title .text {
+    margin-top: 24px !important;
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  /* --------------------------------- Section Title ------------------------ */
+  .section-title .effect::before {
+    width: 5%;
+    height: 2px;
+    left: 39%;
+  }
+
+  .section-title .effect::after {
+    width: 5%;
+    height: 2px;
+    right: 39%;
+  }
+
+  /* --------------------------------- Latest Games Section ------------------------ */
+  .buttons .btn {
+    width: 18%;
+  }
+
+  /* --------------------------------- What We Do Section ------------------------ */
+  #what-we-do .section-title .effect::before {
+    width: 5%;
+    height: 1.5px;
+    left: 38%;
+  }
+
+  #what-we-do .section-title .effect::after {
+    width: 5%;
+    height: 1.5px;
+    right: 38%;
+  }
+
+  /* --------------------------------- Team Members Section ------------------------ */
+  #team-members .section-title .effect::before {
+    width: 5%;
+    height: 2px;
+    left: 39.5%;
+  }
+
+  #team-members .section-title .effect::after {
+    width: 5%;
+    height: 2px;
+    right: 39.5%;
+  }
+
+  /* --------------------------------- Contact Section ------------------------ */
+  #contact .section-title .effect::before {
+    width: 5%;
+    height: 2px;
+    left: 38%;
+  }
+
+  #contact .section-title .effect::after {
+    width: 5%;
+    height: 2px;
+    right: 38%;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  /* --------------------------------- Section Title ------------------------ */
+  .section-title .effect::before {
+    width: 5%;
+    height: 1.5px;
+    left: 39%;
+  }
+
+  .section-title .effect::after {
+    width: 5%;
+    height: 1.5px;
+    right: 39%;
+  }
+
+  /* --------------------------------- Latest Games Section ------------------------ */
+  .buttons .btn {
+    width: 16%;
+  }
+
+  /* --------------------------------- What We Do Section ------------------------ */
+  #what-we-do .section-title .effect::before {
+    width: 5%;
+    height: 1.5px;
+    left: 39%;
+  }
+
+  #what-we-do .section-title .effect::after {
+    width: 5%;
+    height: 1.5px;
+    right: 39%;
+  }
+
+  /* --------------------------------- Contact Section ------------------------ */
+  #contact .section-title .effect::before {
+    width: 5%;
+    height: 2px;
+    left: 39%;
+  }
+
+  #contact .section-title .effect::after {
+    width: 5%;
+    height: 2px;
+    right: 39%;
+  }
+}
